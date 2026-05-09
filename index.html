@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ishita Artistry — Luxury Bridal Makeup Artist</title>
+
+<link rel="icon" type="image/png" href="favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="cursor">
+  <div id="c-hthread"></div>
+  <div id="c-thread"></div>
+  <div id="c-tl"></div>
+  <div id="c-br"></div>
+  <div id="c-diamond"></div>
+</div>
+
+
+<!-- Demo Banner -->
+<div class="demo-banner">
+  <a href="https://wa.me/919909170129" class="demo-cta">
+  ✨ This is a demo website — we can build this for you too.Let's talk →
+</a>
+</div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <p class="loader-brand">ISHITA<span>·</span>ARTISTRY</p>
+    <div class="loader-line"></div>
+  </div>
+</div>
+
+
+<!-- Navbar -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">ISHITA<span>·</span>ARTISTRY</a>
+  <ul class="nav-links">
+    <li><a href="#lookbook">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button class="nav-book" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book a Trial</button></li>
+  </ul>
+  <button class="hamburger" onclick="openMob()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile overlay + menu -->
+<div class="mob-overlay" id="mobOverlay" onclick="closeMob()"></div>
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" onclick="closeMob()"><i class="fas fa-times"></i></button>
+  <a href="#lookbook" onclick="closeMob()">Work</a>
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#faq" onclick="closeMob()">FAQ</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-mesh"></div>
+<div class="hero-glow"></div>
+<div class="hero-grain"></div>
+<div class="hero-orb"></div>
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-content">
+    <p class="hero-eye">Luxury Bridal Artistry</p>
+    <h1 class="hero-h1">
+      <span class="hero-line"><span>Bridal Beauty,</span></span>
+      <span class="hero-line"><span><em>Crafted</em> to Last</span></span>
+      <span class="hero-line"><span>Forever.</span></span>
+    </h1>
+    <p class="hero-sub">Luxury makeup artistry for your most important day — where every brushstroke tells your story.</p>
+    <div class="hero-ctas">
+      <a href="#lookbook" class="btn-gold">View Portfolio</a>
+      <a href="#contact" class="btn-ghost">Book Consultation</a>
+    </div>
+  </div>
+ 
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- LOOKBOOK -->
+<section id="lookbook">
+  <div class="lb-header fade-in">
+    <p class="s-label s-label-center">Portfolio</p>
+    <h2 class="lb-title">The Lookbook</h2>
+    <p class="lb-sub">A curated collection of transformations, each one a unique story</p>
+  </div>
+  <div class="lb-grid">
+
+    <div class="lb-item fade-in fd1">
+      <img src="assets/images/lookbook/look1.jpg" alt="Rajasthani Bridal"/>
+      <div class="lb-overlay"><span class="lb-label">Rajasthani Bridal</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd2">
+      <img src="assets/images/lookbook/look2.jpg" alt="Modern Minimalist"/>
+      <div class="lb-overlay"><span class="lb-label">Modern Minimalist</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd3">
+      <img src="assets/images/lookbook/look3.jpg" alt="Bengali Bride"/>
+      <div class="lb-overlay"><span class="lb-label">Bengali Bride</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd4">
+      <img src="assets/images/lookbook/look4.jpg" alt="Destination Wedding"/>
+      <div class="lb-overlay"><span class="lb-label">Destination Wedding</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd5">
+      <img src="assets/images/lookbook/look5.jpg" alt="Engagement Glow"/>
+      <div class="lb-overlay"><span class="lb-label">Engagement Glow</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd6">
+      <img src="assets/images/lookbook/look6.jpg" alt="Reception Royale"/>
+      <div class="lb-overlay"><span class="lb-label">Reception Royale</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd1">
+      <img src="assets/images/lookbook/look7.jpg" alt="Pre-Wedding Haze"/>
+      <div class="lb-overlay"><span class="lb-label">Pre-Wedding Haze</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd2">
+      <img src="assets/images/lookbook/look8.jpg" alt="South Indian Silk"/>
+      <div class="lb-overlay"><span class="lb-label">South Indian Silk</span></div>
+    </div>
+
+    <div class="lb-item fade-in fd3">
+      <img src="assets/images/lookbook/look9.jpg" alt="Editorial Couture"/>
+      <div class="lb-overlay"><span class="lb-label">Editorial Couture</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="fade-in" style="max-width:560px;">
+    <p class="s-label">What We Offer</p>
+    <h2 class="s-title">Crafted for Every <em>Chapter</em></h2>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card fade-in fd1">
+      <span class="svc-icon">
+  <i class="fas fa-crown"></i>
+</span>
+      <h3 class="svc-name">Bridal Makeup</h3>
+      <p class="svc-desc">Full-day luxury bridal experience — from prep to the final veil. Airbrush-ready, camera-perfect, emotion-proof.</p>
+      <span class="svc-price">Starting ₹15,000</span>
+    </div>
+    <div class="svc-card fade-in fd2">
+      <span class="svc-icon">
+  <i class="fas fa-gem"></i>
+</span>
+      <h3 class="svc-name">Reception Look</h3>
+      <p class="svc-desc">Bold, luminous, and unforgettable. Designed to shine under every light, every lens, every gaze.</p>
+      <span class="svc-price">Starting ₹12,000</span>
+    </div>
+    <div class="svc-card fade-in fd3">
+      <span class="svc-icon">
+  <i class="fas fa-camera-retro"></i>
+</span>
+      <h3 class="svc-name">Pre-Wedding / Shoot</h3>
+      <p class="svc-desc">Editorial-grade looks crafted for golden-hour shoots, locations, and love stories told through a lens.</p>
+      <span class="svc-price">Starting ₹8,000</span>
+    </div>
+    <div class="svc-card fade-in fd4">
+      <span class="svc-icon">
+  <i class="fas fa-wand-magic-sparkles"></i>
+</span>
+      <h3 class="svc-name">Engagement Glam</h3>
+      <p class="svc-desc">Dewy, radiant, and perfectly polished. Because the first chapter of forever deserves its own magic.</p>
+      <span class="svc-price">Starting ₹9,000</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual fade-in">
+
+  <div class="about-frame about-main">
+    <img src="assets/images/about/artist-main.jpg" alt="Ishita Artistry Main">
+  </div>
+
+  <div class="about-frame about-accent">
+    <img src="assets/images/about/artist-accent.jpg" alt="Ishita Artistry Detail">
+  </div>
+
+  <div class="exp-badge">
+    <strong>12+</strong>
+    Years
+  </div>
+
+</div>
+    <div class="about-text fade-in fd2">
+      <p class="s-label">The Artist</p>
+      <h2 class="s-title">Behind Every Bride<br>is an Artist Who <em>Sees</em><br>Her Vision</h2>
+      <p class="about-copy">I'm Ishita Malhotra — a luxury bridal makeup artist based in Mumbai, working across India and internationally. I've spent over a decade studying the architecture of the face, the language of light, and the quiet art of making a woman feel like herself, but elevated.</p>
+      <p class="about-copy">Trained at the Academy of Makeup London and mentored by leading editorial artists, I bring a global perspective to deeply personal moments. Every bride I work with gets my absolute, undivided artistry — not an assistant, not a kit — me.</p>
+      <span class="artist-sig">— Ishita Malhotra</span>
+      <span class="artist-role">Founder · Luxury Bridal Makeup Artist</span>
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-num" data-target="800" data-suffix="+">0</span>
+          <span class="stat-lbl">Brides</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="12" data-suffix="">0</span>
+          <span class="stat-lbl">Years</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="49" data-decimal="true" data-suffix="★">0</span>
+          <span class="stat-lbl">Rating</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="fade-in" style="text-align:center;max-width:500px;margin:0 auto 16px;">
+    <p class="s-label s-label-center">Client Love</p>
+    <h2 class="s-title s-title-center"><em>Whispers</em> of Love</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card fade-in fd1">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Ishita didn't just do my makeup — she understood who I am. I looked in the mirror and saw myself, but on my most beautiful day. I cried happy tears and she fixed them without me even asking."</p>
+      <div class="testi-author">
+        <div class="testi-avatar av1">A</div>
+        <div>
+          <p class="testi-name">Anika Sharma</p>
+          <p class="testi-city">Bride · New Delhi</p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in fd2">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"I flew Ishita to Udaipur for my destination wedding and it was the best decision. The entire team ran on calmness and precision. My photos look like a Vogue editorial — everyone keeps asking who did my face."</p>
+      <div class="testi-author">
+        <div class="testi-avatar av2">P</div>
+        <div>
+          <p class="testi-name">Prerna Khanna</p>
+          <p class="testi-city">Bride · Mumbai</p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in fd3">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"My skin is extremely sensitive and I was terrified. Ishita spent an hour on the phone before our trial understanding my skin. The makeup stayed for 14 hours, looked fresh in every photo, and felt like nothing."</p>
+      <div class="testi-author">
+        <div class="testi-avatar av3">R</div>
+        <div>
+          <p class="testi-name">Rhea Mehta</p>
+          <p class="testi-city">Bride · Bangalore</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="fade-in" style="text-align:center;max-width:480px;margin:0 auto 16px;">
+    <p class="s-label s-label-center">Questions</p>
+    <h2 class="s-title s-title-center">Everything You <em>Want</em> to Know</h2>
+  </div>
+  <div class="faq-wrap fade-in fd1">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Do you travel for destination weddings?
+        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+      </button>
+      <div class="faq-a">
+        <p class="faq-a-inner">Absolutely. I have worked across India — Jaipur, Udaipur, Goa, Kerala, Varanasi — and internationally. Travel and accommodation are arranged separately and quoted based on destination. I love destination weddings; the light, the setting, and the energy always produce my favourite work.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        How far in advance should I book?
+        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+      </button>
+      <div class="faq-a">
+        <p class="faq-a-inner">Wedding season (October–February) fills up 8–12 months in advance. For off-season weddings, 4–6 months is usually sufficient. I strongly recommend securing your date with a deposit as soon as you've confirmed your wedding date — I accept only a limited number of brides per year to ensure every bride gets my full presence.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Is a bridal trial included in the package?
+        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+      </button>
+      <div class="faq-a">
+        <p class="faq-a-inner">Yes — all bridal packages include a full trial session, typically 4–6 weeks before the wedding. The trial is essential: we test the look on your skin, under natural and artificial light, and make sure you feel 100% confident walking down the aisle. I photograph the trial from every angle so we can replicate it perfectly on the day.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        What products do you use?
+        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+      </button>
+      <div class="faq-a">
+        <p class="faq-a-inner">My kit is a curated collection of the world's finest — Charlotte Tilbury, Tom Ford, Armani Beauty, NARS, La Mer skincare prep, and MAC for workhorses. I use only non-comedogenic, dermatologist-tested foundations for sensitive skin. For brides with specific skin conditions, I conduct a thorough consultation and can accommodate most requirements.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Can you accommodate the entire bridal party?
+        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+      </button>
+      <div class="faq-a">
+        <p class="faq-a-inner">Yes. For larger bridal parties, I bring a carefully vetted team of artists trained to my standards. Every member of your party receives the same quality of care and artistry. The team size and timeline are planned meticulously so no one feels rushed and everyone looks incredible.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grad"></div>
+  <div class="contact-inner">
+    <div class="fade-in">
+      <p class="s-label">Book Now</p>
+      <h2 class="s-title" style="color:var(--ivory);">Let's Begin <em>Your</em> Story</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="fade-in fd1">
+        <h3 class="contact-info" style="font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:300;color:var(--gold-pale);margin-bottom:32px;">Reach out — and let's make something beautiful together.</h3>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <p class="ci-lbl">Phone</p>
+            <p class="ci-val">+919909170129</p>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fab fa-instagram"></i></div>
+          <div>
+            <p class="ci-lbl">Instagram</p>
+            <p class="ci-val">@ishita.artistry</p>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <p class="ci-lbl">Based In</p>
+            <p class="ci-val">Mumbai, Maharashtra<br><span style="font-size:.78rem;color:var(--muted-light)">Available pan-India & International</span></p>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <p class="ci-lbl">Enquiry Hours</p>
+            <p class="ci-val">Mon – Sat · 10 AM – 7 PM</p>
+          </div>
+        </div>
+        <a href="https://wa.me/919909170129?text=Hi%20Ishita!%20I%27d%20love%20to%20discuss%20bridal%20makeup%20for%20my%20wedding." target="_blank" class="wa-btn">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+      <div class="contact-form fade-in fd2">
+        <div class="form-row">
+          <div class="form-g">
+            <label>First Name</label>
+            <input type="text" placeholder="Priya"/>
+          </div>
+          <div class="form-g">
+            <label>Last Name</label>
+            <input type="text" placeholder="Sharma"/>
+          </div>
+        </div>
+        <div class="form-g">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 9909170129"/>
+        </div>
+        <div class="form-g">
+          <label>Wedding Date</label>
+          <input type="date"/>
+        </div>
+        <div class="form-g">
+          <label>Service Interested In</label>
+          <select>
+            <option value="" disabled selected>Select a service...</option>
+            <option>Bridal Makeup (Full Day)</option>
+            <option>Reception Look</option>
+            <option>Pre-Wedding / Shoot</option>
+            <option>Engagement Glam</option>
+            <option>Bridal Party Package</option>
+            <option>Destination Wedding</option>
+          </select>
+        </div>
+        <div class="form-g">
+          <label>Message</label>
+          <textarea placeholder="Tell me about your wedding — the vibe, the venue, the dream..."></textarea>
+        </div>
+        <button class="form-submit" id="formSubmit">Send Enquiry →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <p class="footer-brand">ISHITA<span>·</span>ARTISTRY</p>
+      <p class="footer-tagline">"Every brushstroke, a promise."</p>
+      <div class="footer-social">
+        <a href="#" class="soc-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="soc-icon"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="soc-icon"><i class="fab fa-pinterest"></i></a>
+        <a href="#" class="soc-icon"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Ishita</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Studio Hours</h4>
+      <div class="footer-hours">
+        <p><strong style="color:var(--ivory-dark)">Mon – Fri</strong><br>10:00 AM – 7:00 PM</p>
+        <p><strong style="color:var(--ivory-dark)">Saturday</strong><br>10:00 AM – 5:00 PM</p>
+        <p><strong style="color:var(--ivory-dark)">Sunday</strong><br>By appointment only</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Ishita Artistry · All rights reserved · Ahmedabad, Gujarat</p>
+    <div style="display:flex;gap:22px;">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+    <p class="footer-credit">
+  Luxury Bridal Website Concept — Designed & Developed by 
+  <span>Vyom Mahera</span>
+</p>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
